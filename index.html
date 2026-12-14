@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Kunal Kumar · Backend Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Kunal Kumar, a backend developer working with Java, Spring Boot, REST APIs and AI systems like RAG and vector search." />
+  <meta name="theme-color" content="#090a10" />
+  <meta property="og:title" content="Kunal Kumar · Backend Developer" />
+  <meta property="og:description" content="Java, Spring Boot, REST APIs, RAG and vector search. 300+ LeetCode problems solved." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="portrait.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23090a10'/><text x='50' y='66' font-size='54' font-family='Arial' font-weight='700' text-anchor='middle' fill='%237c5cff'>K</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <a class="brand" href="#top">Kunal Kumar</a>
+    <nav class="links" id="navLinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">Portfolio · 2026</p>
+      <h1>Kunal Kumar<span class="dot">.</span></h1>
+      <p class="role">Backend Developer<br />Java · Spring Boot · AI Systems</p>
+      <p class="meta">B.Tech Information Technology / 2023–2027</p>
+      <a class="scroll" href="#about">Scroll to explore ↓</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section reveal">
+      <p class="label">About</p>
+      <div class="about">
+        <div class="about-text">
+          <h2>Hi, I'm Kunal.</h2>
+          <p>I'm a backend developer with a strong foundation in data structures, algorithms and problem solving, with <strong>300+ LeetCode problems</strong> solved.</p>
+          <p>I build backend applications with Java, Spring Boot and REST APIs, and I know React.js for frontend integration. I focus on efficient, secure and reliable software, from vector search engines to encrypted payment pipelines.</p>
+          <div class="socials">
+            <a href="https://github.com/" target="_blank" rel="noopener" id="lnkGithub">GitHub</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" id="lnkLinkedin">LinkedIn</a>
+            <a href="https://leetcode.com/" target="_blank" rel="noopener" id="lnkLeetcode">LeetCode</a>
+          </div>
+        </div>
+        <div class="about-side">
+          <img class="portrait" src="portrait.jpg" alt="Kunal Kumar" width="450" height="553" />
+          <div class="card info">
+            <div><span>Education</span><b>Kalinga Institute of Industrial Technology</b></div>
+            <div><span>Focus</span><b>Backend, Java and AI systems</b></div>
+            <div><span>CGPA</span><b>7.07</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section reveal">
+      <p class="label">Selected work</p>
+      <h2>Projects</h2>
+
+      <article class="card project">
+        <p class="tag">Backend + AI · 01 / 02</p>
+        <h3>Vector Search &amp; RAG System</h3>
+        <p>A Java vector search engine implementing HNSW, KD-Tree and Brute Force, built to compare search speed and retrieval accuracy. A RAG pipeline on Ollama-hosted embedding and language models retrieves document chunks and generates context-aware answers. Spring Boot REST APIs expose document search and question answering.</p>
+        <ul class="chips">
+          <li>Java</li><li>Spring Boot</li><li>Ollama</li><li>HNSW</li><li>KD-Tree</li><li>Brute Force</li>
+        </ul>
+        <div class="flow">
+          <div><i>1</i><b>Input</b><span>Documents + query</span></div>
+          <div><i>2</i><b>Retrieve</b><span>HNSW / KD-Tree</span></div>
+          <div><i>3</i><b>Output</b><span>Grounded answer</span></div>
+        </div>
+        <a class="btn" href="https://github.com/" target="_blank" rel="noopener" data-repo="rag">View source</a>
+      </article>
+
+      <article class="card project">
+        <p class="tag">Backend + Security · 02 / 02</p>
+        <h3>Offline UPI Payment System</h3>
+        <p>A Spring Boot backend that simulates offline UPI transactions, routing messages over a local mesh network with no internet. A five-stage pipeline covers encryption, routing, ingestion, validation and simulated settlement. Hybrid RSA and AES-GCM encryption, plus SHA-256 transaction IDs and idempotency checks, help prevent duplicate processing.</p>
+        <ul class="chips">
+          <li>Java</li><li>Spring Boot</li><li>RSA</li><li>AES-GCM</li><li>SHA-256</li>
+        </ul>
+        <div class="flow">
+          <div><i>1</i><b>Encrypt</b><span>RSA + AES-GCM</span></div>
+          <div><i>2</i><b>Route</b><span>Local mesh</span></div>
+          <div><i>3</i><b>Settle</b><span>Validated, idempotent</span></div>
+        </div>
+        <a class="btn" href="https://github.com/" target="_blank" rel="noopener" data-repo="upi">View source</a>
+      </article>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section reveal">
+      <p class="label">Toolbox</p>
+      <h2>Skills</h2>
+      <div class="grid">
+        <div class="card"><h3>Languages</h3><ul class="chips"><li>Java</li><li>Python</li><li>JavaScript</li><li>SQL</li></ul></div>
+        <div class="card"><h3>Backend</h3><ul class="chips"><li>Spring Boot</li><li>REST APIs</li><li>Hibernate/JPA</li></ul></div>
+        <div class="card"><h3>Frontend</h3><ul class="chips"><li>React.js</li><li>HTML</li><li>CSS</li></ul></div>
+        <div class="card"><h3>Databases</h3><ul class="chips"><li>MySQL</li><li>MongoDB</li></ul></div>
+        <div class="card"><h3>Tools</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>Docker</li><li>Linux</li><li>AWS</li></ul></div>
+        <div class="card"><h3>AI &amp; ML</h3><ul class="chips"><li>RAG</li><li>Vector Search</li><li>LLMs</li><li>NLP</li><li>Machine Learning</li></ul></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section reveal">
+      <p class="label">Journey</p>
+      <h2>Education &amp; leadership</h2>
+
+      <div class="timeline">
+        <div class="t-item">
+          <span class="t-date">Aug 2023 – June 2027</span>
+          <h3>B.Tech in Information Technology</h3>
+          <p>Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar, Odisha. CGPA 7.07.</p>
+          <p class="muted">Computer Networks, Object-Oriented Programming, DBMS, Software Engineering, Operating Systems.</p>
+        </div>
+        <div class="t-item">
+          <span class="t-date">Certification</span>
+          <h3>Professional Training Course on Agentic AI</h3>
+          <p>ExcelR</p>
+        </div>
+        <div class="t-item">
+          <span class="t-date">Certification</span>
+          <h3>AWS Academy Cloud Foundations</h3>
+          <p>AWS Academy</p>
+        </div>
+      </div>
+
+      <h3 class="sub">Leadership &amp; positions</h3>
+      <div class="grid">
+        <div class="card"><b>Student Coordinator</b><span class="muted">Training &amp; Placement Cell. Industry engagement and company coordination.</span></div>
+        <div class="card"><b>Vice President</b><span class="muted">KSAC Societies. Ran society operations and a 1,000+ member student community.</span></div>
+        <div class="card"><b>Team Lead</b><span class="muted">Echelon (MLSA). Led team activities and technical initiatives.</span></div>
+        <div class="card"><b>Officer</b><span class="muted">KIIT International MUN.</span></div>
+        <div class="card"><b>Campus Ambassador</b><span class="muted">Spring Fest, IIT Kharagpur.</span></div>
+        <div class="card"><b>Operations Team</b><span class="muted">KIIT Fest.</span></div>
+        <div class="card"><b>Volunteer</b><span class="muted">TEDx KIIT.</span></div>
+      </div>
+
+      <h3 class="sub">Achievements</h3>
+      <div class="grid two">
+        <div class="card"><b>Volleyball captain</b><span class="muted">Led the team to two intra-university tournament victories.</span></div>
+        <div class="card"><b>Appreciation letter</b><span class="muted">Recognised for discipline and good conduct.</span></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+      <p class="label">Contact</p>
+      <h2>Write to Kunal</h2>
+      <div class="contact">
+        <div class="card">
+          <a class="mail" href="mailto:kunalkumar10616@gmail.com">kunalkumar10616@gmail.com</a>
+          <div class="links-col">
+            <a href="tel:+919661244684"><span>Phone</span><b>+91 96612 44684</b></a>
+            <a href="https://github.com/" target="_blank" rel="noopener" id="lnkGithub2"><span>GitHub</span><b>Open profile</b></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" id="lnkLinkedin2"><span>LinkedIn</span><b>Open profile</b></a>
+            <a href="https://leetcode.com/" target="_blank" rel="noopener" id="lnkLeetcode2"><span>LeetCode</span><b>300+ problems</b></a>
+          </div>
+        </div>
+        <form class="card" id="form">
+          <h3>Leave a message</h3>
+          <label>Name<input name="name" required autocomplete="name" /></label>
+          <label>Email<input name="email" type="email" required autocomplete="email" /></label>
+          <label>Message<textarea name="message" rows="4" required></textarea></label>
+          <button class="btn" type="submit">Open email draft</button>
+          <p class="muted small">Opens your email app so you can review and send your message.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <b>Kunal Kumar.</b>
+      <p class="muted">Backend Developer · Java · Spring Boot · AI Systems</p>
+      <p class="muted small">© 2026 Kunal Kumar</p>
+    </div>
+    <a class="btn ghost" href="#top">Back to top ↑</a>
+  </footer>
+
+  <!-- Appearance panel -->
+  <button class="fab fab-theme" id="themeBtn" aria-label="Appearance">◐</button>
+  <aside class="panel" id="themePanel" aria-hidden="true">
+    <div class="panel-head"><b>Appearance</b><button id="themeClose" aria-label="Close">×</button></div>
+    <p class="muted small">Pick a theme or accent. Saved in this browser.</p>
+    <div class="swatches" id="themes">
+      <button data-theme="midnight" style="--s:#090a10;--a:#7c5cff">Midnight</button>
+      <button data-theme="ocean" style="--s:#07131c;--a:#22d3ee">Ocean</button>
+      <button data-theme="forest" style="--s:#07140e;--a:#34d399">Forest</button>
+      <button data-theme="ember" style="--s:#150b09;--a:#fb923c">Ember</button>
+    </div>
+    <label class="accent">Custom accent <input type="color" id="accent" value="#7c5cff" /></label>
+    <button class="btn ghost" id="reset">Reset</button>
+  </aside>
+
+  <!-- Q&A -->
+  <button class="fab fab-chat" id="chatBtn" aria-label="Portfolio Q&A">?</button>
+  <aside class="panel chat" id="chatPanel" aria-hidden="true">
+    <div class="panel-head"><b>Portfolio Q&amp;A</b><button id="chatClose" aria-label="Close">×</button></div>
+    <p class="muted small">Answers are based on Kunal's résumé.</p>
+    <div class="log" id="log"></div>
+    <div class="suggest" id="suggest"></div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
